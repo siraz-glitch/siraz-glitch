@@ -1,16 +1,30 @@
-## Hi there 👋
+Civil Engineer based in Japan 🇯🇵
 
-<!--
-**siraz-glitch/siraz-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- Nepali Civil Engineer
+- Working in HVAC, construction, and engineering projects
+- Learning Go, Python, React, and backend development
+- Interested in Construction Technology and Engineering Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+- HVAC Duct Size Calculator
+- Construction Quantity Estimator (Planned)
+- Site Report Generator (Planned)
+- Drawing Management API (Planned)
+
+## Currently Learning
+
+-Python
+- Go
+- Git & GitHub
+- React
+- HVAC Design
+- BIM/CAD Automation
+
+## Goals for 2026
+
+- Build a strong construction-tech portfolio
+- Transition toward engineering software development
+- Create useful tools for engineers
